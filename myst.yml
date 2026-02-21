@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: ec3ed9af-1673-4cfa-bff2-e98edacc10a3
+  title: Machine Learning Notes
+  description: A collection of my machine learning notes for revision
+  # keywords: []
+  authors: ["Akshay Jain"]
+  # github:
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
